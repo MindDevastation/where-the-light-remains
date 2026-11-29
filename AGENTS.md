@@ -35,3 +35,6 @@ Use these project-local skills, as relevant:
 - `elyora-production-integrator`: safe legacy reuse, state migration and implementation planning.
 
 These are authored local workflows, not downloaded software packages or proof of Blender/Godot runtime installation. Do not silently change approved poem or overwrite historical code.
+
+## Independent critical game direction
+Use `elyora-game-director` for cross-discipline reviews, visual milestone acceptance and stop/go decisions. It is intentionally skeptical and must use observed evidence, including NOT TESTED, rather than automatically approving work. GitHub candidate audit: `docs/production/GITHUB_SKILLS_AUDIT_2026-11-29.md`. Third-party libraries are research candidates, not installed executable frameworks; do not run external installers/hooks without inspection.
