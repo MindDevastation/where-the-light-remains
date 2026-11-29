@@ -23,3 +23,15 @@ Report changed paths, checks actually performed, branch and commit. Never claim 
 
 ## Additional Codex development skills
 Read matching files in `.agents/skills/`: `game-creative-director`, `game-designer`, `game-art-director`, `game-audio-director`, `game-technical-director`, and `game-qa-lead`. They are project-local Codex adaptations, not a complete imported GameForge framework. For reboot decisions read `docs/narrative/reboot/REBOOT_CHARTER_v0.1.md` and `STORY_DIRECTIONS_v0.1.md`.
+
+## Elyora visual-first production skills (owner direction 2026-11-29)
+New world story replaces legacy Archive narrative as the creative target; old runtime remains intact until reviewed migration. Target camera is third-person exploration with close inspection mode. Engine remains Godot 4; Blender is the source DCC. GTX 1060 at 1080p High/60 is an unverified performance goal. Cinematic animatics, voice recording and soundtrack production are deferred.
+
+Use these project-local skills, as relevant:
+- `elyora-concept-art`: approved multi-view designs and concept-to-model handoff.
+- `blender-game-asset-pipeline`: modeling, UV/PBR, rig, LOD, GLB and Godot acceptance.
+- `godot-third-person-exploration`: camera/controller and inspection prototype.
+- `godot-gtx1060-visual-performance`: scene profiling and quality gates.
+- `elyora-production-integrator`: safe legacy reuse, state migration and implementation planning.
+
+These are authored local workflows, not downloaded software packages or proof of Blender/Godot runtime installation. Do not silently change approved poem or overwrite historical code.
