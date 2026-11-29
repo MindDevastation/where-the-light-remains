@@ -12,10 +12,13 @@ Project-local Codex skills live under `.agents/skills/<skill-name>/SKILL.md`. Re
 - `game-narrative-director`: design and integrate narrative proposals with puzzles, world and emotional arc.
 - `developmental-editor`: independent structural review after a narrative draft, before canon approval.
 
-Follow `.agents/skills/STORY_WORKFLOW.md`. These are adapted skill instructions, not automatically launched subagents. Explicit owner approval is required before changing canonical story, finale or major production decisions.
+Follow `.agents/skills/STORY_WORKFLOW.md`. These are adapted skill instructions, not automatically launched subagents. Owner has authorized a full narrative-first reboot on this feature branch (2026-11-29). Old canon is historical reference, not a creative constraint. Keep new story drafts in docs/narrative/reboot/ until a new narrative direction is selected; preserve previous files and implementation until a reviewed migration plan.
 
 ## Upstream GameForge
 https://github.com/AlterLab-IEU/AlterLab_GameForge is a source of techniques, not a directly compatible Codex plugin. Do not execute its Claude-specific commands, hooks, or project initialization. Future full import must pin an upstream revision, inspect licenses and hooks, and adapt skills selectively without overwriting this project's instructions.
 
 ## Delivery
 Report changed paths, checks actually performed, branch and commit. Never claim tests or installations that did not occur.
+
+## Additional Codex development skills
+Read matching files in `.agents/skills/`: `game-creative-director`, `game-designer`, `game-art-director`, `game-audio-director`, `game-technical-director`, and `game-qa-lead`. They are project-local Codex adaptations, not a complete imported GameForge framework. For reboot decisions read `docs/narrative/reboot/REBOOT_CHARTER_v0.1.md` and `STORY_DIRECTIONS_v0.1.md`.
