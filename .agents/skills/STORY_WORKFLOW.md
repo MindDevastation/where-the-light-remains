@@ -25,3 +25,6 @@ For archival verses and the final confession structure, after narrative outline 
 4. Game Narrative Director places approved couplets in ten world fragments and the final archival entry.
 5. Owner approves the exact canonical poem before in-engine implementation.
 Do not treat the earlier draft couplets as approved final verse. Verify exactly twenty lines and the initials of odd-numbered lines equal ЯЛЮБЛЮТЕБЯ.
+
+## Elyora visual-first implementation handoff
+For new production work: (1) `elyora-production-integrator` inventories actual legacy assets and implementation; (2) `game-art-director` plus `elyora-concept-art` lock zone and asset views; (3) `blender-game-asset-pipeline` creates editable sources and verified GLB; (4) `godot-third-person-exploration` prototypes the camera; (5) `godot-gtx1060-visual-performance` benchmarks real gameplay; (6) `game-qa-lead` validates regression and accessibility. Cinematic production deferred. Prior first-person and old-story requirements are historical until the new migration is approved; do not change runtime scenes merely because this workflow exists.
