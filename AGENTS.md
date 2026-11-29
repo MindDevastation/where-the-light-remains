@@ -1,0 +1,21 @@
+# Codex project instructions - Where the Light Remains
+
+## Scope
+This is an existing Godot 4.7.2 game. Codex is the development agent. Do not run Claude Code plugin installation, hooks or bootstrap commands in this repository.
+
+## Canon and recovery
+Before modifying story or implementation, read `README.md`, `docs/design/PROJECT_BIBLE_INDEX.md`, its authoritative documents in precedence order, and `docs/production/WORK_RECOVERY.md`. Distinguish approved canon, implemented work and proposals. Preserve newer remote checkpoints and existing saves, Git LFS assets and production gates.
+
+## Skills
+Project-local Codex skills live under `.agents/skills/<skill-name>/SKILL.md`. Read a skill's file when the user request matches its scope:
+- `creative-ideation`: divergent original story concepts and alternatives.
+- `game-narrative-director`: design and integrate narrative proposals with puzzles, world and emotional arc.
+- `developmental-editor`: independent structural review after a narrative draft, before canon approval.
+
+Follow `.agents/skills/STORY_WORKFLOW.md`. These are adapted skill instructions, not automatically launched subagents. Explicit owner approval is required before changing canonical story, finale or major production decisions.
+
+## Upstream GameForge
+https://github.com/AlterLab-IEU/AlterLab_GameForge is a source of techniques, not a directly compatible Codex plugin. Do not execute its Claude-specific commands, hooks, or project initialization. Future full import must pin an upstream revision, inspect licenses and hooks, and adapt skills selectively without overwriting this project's instructions.
+
+## Delivery
+Report changed paths, checks actually performed, branch and commit. Never claim tests or installations that did not occur.
