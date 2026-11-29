@@ -46,3 +46,29 @@ Do not pass off an unscanned draft as metrically verified. Do not invent externa
 
 ## Handoff
 Send approved verse to game-narrative-director for insertion into the ten archive fragments, developmental-editor for spoiler and story pass, then technical director for exact string/initial validation and in-game rendering. Preserve a versioned canonical source of truth for poem text.
+
+## Imported methodology: poetry (adapted)
+Source: https://github.com/serejaris/kimi-skills/blob/main/skills/general-writing/poetry/SKILL.md
+Upstream path: skills/general-writing/poetry/SKILL.md
+Retrieved: 2026-11-29. Adaptation is selective, not a verbatim installation or claim of upstream subagent support.
+
+### Four-stage poetry workflow
+1. **Blueprint**: state poetic form, line count, metrical plan, rhyme plan, thematic arc, central images, acoustic texture and inventor's narrative voice. Specify the ten constrained opening letters before drafting.
+2. **Competing drafts**: write 2-3 substantially different full 20-line candidates, varying image families, tonal restraint and rhythmic strategy, without altering the required acrostic or established lore.
+3. **Independent review passes**: (a) formal verifier checks acrostic, line count, stress and rhymes; (b) sound editor reviews euphony, cadence, enjambment and aloud reading; (c) literary editor checks image specificity, emotional restraint and compression; (d) narrative editor checks archival plausibility and spoiler risk. For each failure write a concrete revision brief and revise, up to two planned review cycles before reporting unresolved issues.
+4. **Selection and integration**: compare candidates against a fixed rubric, present best and alternatives, then insert only owner-approved text into archival scenes and postgame reveal.
+
+### Evaluation rubric adapted from upstream
+- Image precision and originality: 30%.
+- Sound, rhythm and read-aloud quality: 25%.
+- Form and acrostic integrity: 20%.
+- Emotional resonance without overt spoilers: 15%.
+- Compression and absence of filler: 10%.
+These weights are editorial heuristics, not measured quality scores. A formally correct but unnatural poem must fail review regardless of total.
+
+### Codex compatibility changes
+- Do not call upstream `create_subagent`, `task`, or `poetry_writer` unless such tools are actually available. Sequential role-based reviews are valid.
+- Do not copy upstream paths `/mnt/agents/output`, `anti-ai.md`, `review.md`, or `scripts/check_wordcount.py` unless separately installed and verified. Use this skill's self-contained criteria.
+- Do not force DOCX export for an in-engine poem; the canonical deliverable is a versioned UTF-8 Markdown text source in the repository. Export only when requested.
+- Preserve upstream source credit and do not claim full installation of the parent general-writing system.
+- Keep all archival text and reveal order consistent with the latest owner directive: world ending -> archival poem -> revealed acrostic -> inventor's private note -> real author's confession.
