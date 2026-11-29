@@ -11,6 +11,7 @@ Project-local Codex skills live under `.agents/skills/<skill-name>/SKILL.md`. Re
 - `creative-ideation`: divergent original story concepts and alternatives.
 - `game-narrative-director`: design and integrate narrative proposals with puzzles, world and emotional arc.
 - `developmental-editor`: independent structural review after a narrative draft, before canon approval.
+- `russian-poetry-master`: specialized Russian verse, formal acrostic verification and poetic revision; incorporates an adapted upstream poetry workflow from serejaris/kimi-skills.
 
 Follow `.agents/skills/STORY_WORKFLOW.md`. These are adapted skill instructions, not automatically launched subagents. Owner has authorized a full narrative-first reboot on this feature branch (2026-11-29). Old canon is historical reference, not a creative constraint. Keep new story drafts in docs/narrative/reboot/ until a new narrative direction is selected; preserve previous files and implementation until a reviewed migration plan.
 
