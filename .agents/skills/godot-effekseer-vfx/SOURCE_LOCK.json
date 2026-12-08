@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-12-09",
+  "status": "reference_pins_only",
+  "runtime_release": null,
+  "sources": [
+    {
+      "repo": "effekseer/Effekseer",
+      "sha": "b5700082b49bc5f919610880dafddc90211a9a4e",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "effekseer/EffekseerForGodot4",
+      "sha": "8706d2917c2487efac3a4943c16a10dfcfc5b127",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot",
+      "sha": "ed1daf0bf001b61586d9930840f2f1394092c079",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot-docs",
+      "sha": "9adca4c1c72917bfe1b7be3108abed5ce26696a6",
+      "license_metadata": "NOASSERTION",
+      "offline_snapshot": "not_materialized"
+    }
+  ]
+}

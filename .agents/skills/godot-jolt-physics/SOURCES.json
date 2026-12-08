@@ -1,0 +1,43 @@
+[
+  {
+    "id": "jolt",
+    "repo": "jrouwe/JoltPhysics",
+    "license": "MIT",
+    "licensePath": "LICENSE",
+    "files": [
+      "README.md",
+      "Docs/Samples.md"
+    ],
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "engine",
+    "repo": "godotengine/godot",
+    "license": "MIT",
+    "licensePath": "LICENSE.txt",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/godotengine/godot",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "docs",
+    "repo": "godotengine/godot-docs",
+    "license": "NOASSERTION",
+    "licensePath": null,
+    "files": [
+      "tutorials/physics/using_jolt_physics.rst",
+      "classes/class_projectsettings.rst"
+    ],
+    "url": "https://github.com/godotengine/godot-docs",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  }
+]

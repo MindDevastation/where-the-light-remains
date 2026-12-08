@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-12-09",
+  "status": "reference_pins_only",
+  "runtime_release": null,
+  "sources": [
+    {
+      "repo": "TokisanGames/Terrain3D",
+      "sha": "69699ff0e3b629230dd1a0d7e6e7dda84cca2d26",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot",
+      "sha": "ed1daf0bf001b61586d9930840f2f1394092c079",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot-docs",
+      "sha": "9adca4c1c72917bfe1b7be3108abed5ce26696a6",
+      "license_metadata": "NOASSERTION",
+      "offline_snapshot": "not_materialized"
+    }
+  ]
+}

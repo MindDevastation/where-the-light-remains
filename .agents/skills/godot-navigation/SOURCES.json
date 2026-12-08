@@ -1,0 +1,44 @@
+[
+  {
+    "id": "recast",
+    "repo": "recastnavigation/recastnavigation",
+    "license": "Zlib",
+    "licensePath": "License.txt",
+    "files": [
+      "README.md",
+      "Docs/_2_BuildingAndIntegrating.md"
+    ],
+    "url": "https://github.com/recastnavigation/recastnavigation",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "engine",
+    "repo": "godotengine/godot",
+    "license": "MIT",
+    "licensePath": "LICENSE.txt",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/godotengine/godot",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "docs",
+    "repo": "godotengine/godot-docs",
+    "license": "NOASSERTION",
+    "licensePath": null,
+    "files": [
+      "tutorials/navigation/navigation_introduction_3d.rst",
+      "classes/class_navigationagent3d.rst",
+      "classes/class_navigationregion3d.rst"
+    ],
+    "url": "https://github.com/godotengine/godot-docs",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  }
+]

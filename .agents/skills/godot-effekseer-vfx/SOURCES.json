@@ -1,0 +1,55 @@
+[
+  {
+    "id": "effect",
+    "repo": "effekseer/Effekseer",
+    "license": "MIT",
+    "licensePath": "LICENSE",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/effekseer/Effekseer",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "effectgodot",
+    "repo": "effekseer/EffekseerForGodot4",
+    "license": "MIT",
+    "licensePath": "LICENSE",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/effekseer/EffekseerForGodot4",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "engine",
+    "repo": "godotengine/godot",
+    "license": "MIT",
+    "licensePath": "LICENSE.txt",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/godotengine/godot",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "docs",
+    "repo": "godotengine/godot-docs",
+    "license": "NOASSERTION",
+    "licensePath": null,
+    "files": [
+      "tutorials/3d/particles/index.rst",
+      "classes/class_gpuparticles3d.rst"
+    ],
+    "url": "https://github.com/godotengine/godot-docs",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  }
+]
