@@ -1,0 +1,41 @@
+[
+  {
+    "id": "voxel",
+    "repo": "Zylann/godot_voxel",
+    "license": "MIT",
+    "licensePath": "LICENSE.md",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/Zylann/godot_voxel",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "engine",
+    "repo": "godotengine/godot",
+    "license": "MIT",
+    "licensePath": "LICENSE.txt",
+    "files": [
+      "README.md"
+    ],
+    "url": "https://github.com/godotengine/godot",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  },
+  {
+    "id": "docs",
+    "repo": "godotengine/godot-docs",
+    "license": "NOASSERTION",
+    "licensePath": null,
+    "files": [
+      "tutorials/3d/index.rst"
+    ],
+    "url": "https://github.com/godotengine/godot-docs",
+    "scope": "research reference; not an approved binary",
+    "retrieved": "2026-12-09",
+    "mandatory": true
+  }
+]

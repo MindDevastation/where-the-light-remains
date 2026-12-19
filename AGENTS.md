@@ -38,3 +38,16 @@ These are authored local workflows, not downloaded software packages or proof of
 
 ## Independent critical game direction
 Use `elyora-game-director` for cross-discipline reviews, visual milestone acceptance and stop/go decisions. It is intentionally skeptical and must use observed evidence, including NOT TESTED, rather than automatically approving work. GitHub candidate audit: `docs/production/GITHUB_SKILLS_AUDIT_2026-11-29.md`. Third-party libraries are research candidates, not installed executable frameworks; do not run external installers/hooks without inspection.
+
+
+## Candidate technical source workflows (2026-12-19)
+
+For the following matching tasks, read the named project-local candidate skill and [mandatory source access](.agents/skills/MANDATORY_SOURCE_ACCESS.md) first:
+- `godot-mesh-optimization`: geometry/glTF and LOD.
+- `godot-terrain3d-worldbuilding`: terrain and vegetation.
+- `godot-jolt-physics`: physics and collisions.
+- `godot-effekseer-vfx`: effects and particles.
+- `godot-navigation`: navigation and NPC routing.
+- `godot-voxel-terrain`: reserve; only after a justified requirement.
+
+All six are instruction files with pinned references, not installed engine plugins or validated runtime capabilities. Fail closed on inaccessible mapped source; no third-party installation or runtime change is authorized by this documentation. [Research index](docs/production/ELYORA_RESEARCH_INDEX.md) distinguishes historical evidence and pending work. The repository's current project name is Elyora; the historic slug is retained.

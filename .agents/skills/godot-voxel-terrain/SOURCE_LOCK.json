@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-12-09",
+  "status": "reference_pins_only",
+  "runtime_release": null,
+  "sources": [
+    {
+      "repo": "Zylann/godot_voxel",
+      "sha": "44ef4bf1e9914fed7c02b5577c494ff11342d2d2",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot",
+      "sha": "ed1daf0bf001b61586d9930840f2f1394092c079",
+      "license_metadata": "MIT",
+      "offline_snapshot": "not_materialized"
+    },
+    {
+      "repo": "godotengine/godot-docs",
+      "sha": "9adca4c1c72917bfe1b7be3108abed5ce26696a6",
+      "license_metadata": "NOASSERTION",
+      "offline_snapshot": "not_materialized"
+    }
+  ]
+}
